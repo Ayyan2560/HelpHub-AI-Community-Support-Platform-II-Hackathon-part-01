@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HelpHub AI | Request Detail</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script defer src="/app.js"></script>
+</head>
+
+<body data-page="requestdetail">
+    <div class="site-shell">
+        <header class="topbar">
+            <div class="container nav">
+                <a class='brand' href='/'><span class="brand-badge">H</span><span>HelpHub AI</span></a>
+                <nav class="nav-links">
+                    <a href='/dashboard.html'>Dashboard</a>
+                    <a href='/explore.html'>Explore</a>
+                    <a href='/create-request.html'>Create Request</a>
+                </nav>
+                <div class="nav-actions"><a class='pill' href='/notifications.html'>Notifications</a></div>
+            </div>
+        </header>
+        <main class="container">
+            <section class="page-hero">
+                <div class="panel">
+                    <p class="eyebrow">Request details</p>
+                    <h1 style="font-size: clamp(2.2rem, 4vw, 4rem);">Community support thread</h1>
+                    <p>Discuss the challenge, get hands-on help, mark progress, and celebrate solutions.</p>
+                </div>
+            </section>
+            <section class="detail-grid section">
+                <article class="form-card stack" style="grid-column: 1 / -1;">
+                    <div data-request-meta class="card-meta"></div>
+                    <h1 data-request-title>Loading...</h1>
+                    <p data-request-description></p>
+                    <p class="section-kicker">AI Summary</p>
+                    <blockquote data-request-summary></blockquote>
+                    <div data-request-tags class="tag-row"></div>
+                    <div data-request-requester class="info-row"></div>
+                    <div class="row" style="gap: 12px;">
+                        <button class="btn btn-primary" data-cta-help>Offer to Help</button>
+                        <button class="btn btn-secondary" data-cta-solved>Mark as Solved</button>
+                    </div>
+                </article>
+                <aside class="panel">
+                    <p class="section-kicker">Helpers interested</p>
+                    <h3>Community responders</h3>
+                    <div data-helper-list></div>
+                </aside>
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>
